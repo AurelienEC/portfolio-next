@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio - Aurélien
 
-## Getting Started
+Bienvenue sur le dépôt de mon portfolio personnel. Ce projet a été réalisé avec [Next.js](https://nextjs.org) pour présenter mon parcours, mes compétences et mes réalisations.
 
-First, run the development server:
+## Fonctionnalités
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Le site est composé des sections suivantes :
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Accueil** : Présentation générale.
+- **À propos** : Informations sur mon profil et mon expérience.
+- **Projets** : Galerie de mes projets réalisés, avec des pages détaillées pour chacun.
+- **Formation** : Détails sur mon parcours éducatif et mes certifications.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Technologies utilisées
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework** : [Next.js](https://nextjs.org/)
+- **Langage** : JavaScript / React
+- **Styles** : CSS Modules
 
-## Learn More
+## Installation et Démarrage
 
-To learn more about Next.js, take a look at the following resources:
+Pour lancer le projet localement, suivez ces étapes :
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1.  **Installer les dépendances** :
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+    ```bash
+    npm install
+    # ou
+    yarn install
+    # ou
+    pnpm install
+    # ou
+    bun install
+    ```
 
-## Deploy on Vercel
+2.  **Lancer le serveur de développement** :
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+    ```bash
+    npm run dev
+    # ou
+    yarn dev
+    # ou
+    pnpm dev
+    # ou
+    bun dev
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3.  **Ouvrir le navigateur** :
+    Rendez-vous sur [http://localhost:3000](http://localhost:3000) pour voir le résultat.
+
+## En savoir plus sur Next.js
+
+Pour en savoir plus sur Next.js, consultez les ressources suivantes :
+
+- [Documentation Next.js](https://nextjs.org/docs) - découvrez les fonctionnalités et l'API de Next.js.
+- [Learn Next.js](https://nextjs.org/learn) - un tutoriel interactif sur Next.js.
+
+## Déploiement
+
+Le moyen le plus simple de déployer votre application Next.js est d'utiliser la [plateforme Vercel](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme).
+
+Consultez la [documentation de déploiement Next.js](https://nextjs.org/docs/app/building-your-application/deploying) pour plus de détails.
